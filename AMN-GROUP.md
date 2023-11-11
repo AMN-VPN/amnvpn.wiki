@@ -1,7 +1,7 @@
  
  # [ جهت خرید فیلترشکن اینجا کلیک کنید 👈](https://amngroup1.space/)
 
-![AMN VPN](https://amngroup1.space/wp-content/uploads/2023/09/AMNBANER3-1024x913.gif)
+![AMN VPN](https://raw.githubusercontent.com/AMN-VPN/AMN-VPN.github.io/ebe281cca6e7fc32cb5980c60244659d64a613d9/AMNBANER3.gif)
  # [ جهت خرید فیلترشکن اینجا کلیک کنید 👈](https://amngroup1.space/)
 **[AMN VPN Telegram](https://t.me/buyamnvpn) 👈جهت دریافت تخفیفات روزانه در کانال تلگرام ما عضو شوید**❤️
 
